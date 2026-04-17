@@ -22,3 +22,11 @@ export class ChatGPTNetworkError extends ChatGPTError {
     this.name = 'ChatGPTNetworkError';
   }
 }
+
+/** 操作超時 */
+export class ChatGPTTimeoutError extends ChatGPTError {
+  constructor(message: string) {
+    super(message);
+    this.name = 'ChatGPTTimeoutError';
+  }
+}

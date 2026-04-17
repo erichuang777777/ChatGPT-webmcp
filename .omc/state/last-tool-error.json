@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"npm run lint 2>&1 && npm test 2>&1 && npm run smoke 2>&1\",\"timeout\":60000,\"description\":\"Run linting, unit tests, and smoke tests\"}",
+  "error": "Exit code 1\n\n> chatgpt-web-mcp@2.0.0 lint\n> eslint src/ scripts/ test/\n\n\nD:\\chatgpt-web-mcp\\src\\chatgpt-client.ts\n    4:49  error  'ChatGPTTimeoutError' is defined but never used     @typescript-eslint/no-unused-vars\n   14:3   error  'ExportFormat' is defined but never used            @typescript-eslint/no-unused-vars\n  219:9   error  'message' is never reassigned. Use 'const' instead  prefer-const\n\n✖ 3 problems (3 errors, 0 warnings)\n  1 error and 0 warnings potentially fixable with the `--fix`...",
+  "timestamp": "2026-04-17T17:12:46.321Z",
+  "retry_count": 1
+}
