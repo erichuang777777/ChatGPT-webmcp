@@ -1,0 +1,7 @@
+node_modules/
+dist/
+chatgpt-cookies.json
+.env
+*.local
+.DS_Store
+Thumbs.db
